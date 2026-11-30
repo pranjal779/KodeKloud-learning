@@ -1,4 +1,4 @@
-# Lab: Setting up RDS with Secrets manager
+<img width="2478" height="1372" alt="image" src="https://github.com/user-attachments/assets/d21e62e7-8b7f-4843-876d-86083f27da72" /># Lab: Setting up RDS with Secrets manager
 
 <img width="937" height="1247" alt="image" src="https://github.com/user-attachments/assets/88735323-6523-4dc2-8737-7288853221da" />
 <img width="832" height="1282" alt="image" src="https://github.com/user-attachments/assets/f1790460-7472-4385-b19e-128406e6f29e" />
@@ -31,6 +31,24 @@
 <img width="2475" height="1303" alt="image" src="https://github.com/user-attachments/assets/aafa454b-6f2e-47a2-8f99-311d152d5055" />
 
 -----------------
+
+# 2nd attempt
+
+<img width="1156" height="1292" alt="image" src="https://github.com/user-attachments/assets/7a8e3ecd-627b-44f3-a862-39483d0ec8cc" />
+<img width="1050" height="816" alt="image" src="https://github.com/user-attachments/assets/ff5765a3-e15c-40f2-b2b9-35bba46dda9e" />
+<img width="1033" height="935" alt="image" src="https://github.com/user-attachments/assets/6abc8819-822c-4a4d-b892-d1e9c15646d0" />
+<img width="1967" height="1322" alt="image" src="https://github.com/user-attachments/assets/cccf99b9-e682-480a-901f-cd847ad4812b" />
+<img width="2432" height="1318" alt="image" src="https://github.com/user-attachments/assets/1f329951-69a4-4d80-87e6-cf9c8d0aa365" />
+<img width="2468" height="1341" alt="image" src="https://github.com/user-attachments/assets/1eac051a-ea04-4819-b440-43bb61f4eeea" />
+<img width="2478" height="1372" alt="image" src="https://github.com/user-attachments/assets/337d8d37-77e6-4b89-b52b-9f797e0f620e" />
+<img width="2332" height="1327" alt="image" src="https://github.com/user-attachments/assets/bae905bb-b76e-4f97-b8ce-8576e7afbb22" />
+<img width="2447" height="1363" alt="image" src="https://github.com/user-attachments/assets/df2965ff-aa85-498e-b071-2f05d5fdb7dc" />
+<img width="2405" height="1272" alt="image" src="https://github.com/user-attachments/assets/d054e88e-a150-4768-9880-a9a24d5d8d76" />
+<img width="2323" height="1207" alt="image" src="https://github.com/user-attachments/assets/d896a6e4-a9a2-4f1b-8b81-70940fb3c3c5" />
+<img width="2332" height="1292" alt="image" src="https://github.com/user-attachments/assets/70364261-c051-4ce8-a0ab-84993bb10a90" />
+<img width="2517" height="1310" alt="image" src="https://github.com/user-attachments/assets/32704d55-d935-40a6-95ce-d07a702e5230" />
+
+---------
 
 
 
