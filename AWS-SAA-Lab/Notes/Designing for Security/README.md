@@ -1,0 +1,37 @@
+# Designing for Security
+## 34 Lessons
+
+- MegaSection Introduction – The Design for X Portion 09:33
+- Agenda and Introduction for Designing for Security 07:30
+- Design Principles of the Security 14:02
+- Understanding the seven foundations of Security 11:14
+- AWS Shared Responsibility Model 05:56
+- Turning up Security on Network Services – Part 1 28:46
+- Turning up Security on Network Services – Part 2 32:57
+- Turning up Security on Network Services – Part 3 25:39
+- Lab: Protecting your Perimeter with NACLs and SecGroups
+- Turning up Security on Storage Services – Part 1 28:27
+- Turning up Security on Storage Services – Part 2 26:56
+- Turning up Security on Storage Services – Part 3 30:32
+- Lab: Enabling Encryption and Versioning for S3
+- Turning up Security on Compute Services – Part 1 41:10
+- Turning up Security on Compute Services – Part 2 12:00
+- Turning up Security on Compute Services – Part 3 23:06
+- Turning up Security on Compute Services – Part 4 44:36
+- Turning up Security on Compute Services – Part 5 21:07
+- Turning up Security on Compute Services – Part 6 39:38
+- Turning up Security on Database Services – Part 1 31:35
+- Turning up Security on Database Services – Part 2 18:44
+- Turning up Security on Database Services – Part 3 25:30
+- Turning up Security on Database Services – Part 4 19:27
+- Turning up Security on Database Services – Part 5 18:58
+- Turning up Security on Database Services – Part 6 07:24
+- Turning up Security on Application Integration – Part 1 24:45
+- Turning up Security on Application Integration – Part 2 21:28
+- Turning up Security on Data Services – Part 1 29:14
+- Turning up Security on Data Services – Part 2 19:00
+- Turning up Security on Migration/Transfer Services 21:24
+- Turning up Security on Management Services – Part 1 23:29
+- Turning up Security on Management Services – Part 2 23:04
+- Turning up Security on Security Services – Part 1 21:57
+- Turning up Security on Security Services – Part 2
